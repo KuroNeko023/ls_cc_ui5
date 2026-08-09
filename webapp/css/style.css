@@ -1,0 +1,27 @@
+.demoSupplierList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-size: 1.05rem;
+}
+
+.demoSupplierCard {
+    border-radius: 0.5rem;
+}
+
+.demoSupplierCard .sapMPanelHdr {
+    font-size: 1.15rem;
+}
+
+.demoSupplierMeta {
+    font-size: 1rem;
+    color: var(--sapContent_LabelColor, var(--sapNeutralTextColor));
+}
+
+#ratingTrendDemoPage .sapMPageHeader .sapMTitle {
+    font-size: 1.4rem;
+}
+
+#introText {
+    font-size: 1.05rem;
+}

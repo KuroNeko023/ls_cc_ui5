@@ -1,0 +1,81 @@
+<mvc:View
+    controllerName="retingtrend.demo.ratingtrend.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:custom="demo.control">
+    <Page id="ratingTrendDemoPage" title="Supplier Performance Scorecard" class="sapUiContentPadding">
+        <content>
+            <VBox id="introBox" class="sapUiSmallMarginBottom">
+                <Text id="introText"
+                    text="Combined star rating and trend sparkline per supplier, reviewed quarterly against SLA commitments."/>
+            </VBox>
+            <VBox id="supplierList" class="demoSupplierList">
+ 
+                <Panel id="panelAcme" headerText="Acme Logistics" class="demoSupplierCard">
+                    <content>
+                        <HBox id="hboxAcme" alignItems="Center" justifyContent="SpaceBetween">
+                            <Text id="metaAcme" class="demoSupplierMeta"
+                                text="Category: Freight   •   Last Reviewed: 12 May 2026"/>
+                            <custom:RatingTrend id="acmeRating" value="4" maxValue="5" change="onRatingChange">
+                                <custom:trend>
+                                    <custom:TrendPoint id="acmeJan" period="Jan" score="3.2"/>
+                                    <custom:TrendPoint id="acmeFeb" period="Feb" score="3.6"/>
+                                    <custom:TrendPoint id="acmeMar" period="Mar" score="3.8"/>
+                                    <custom:TrendPoint id="acmeApr" period="Apr" score="4.0"/>
+                                    <custom:TrendPoint id="acmeMay" period="May" score="4.2"/>
+                                </custom:trend>
+                                <custom:customData>
+                                    <core:CustomData id="acmeCustomData" key="supplierName" value="Acme Logistics"/>
+                                </custom:customData>
+                            </custom:RatingTrend>
+                        </HBox>
+                    </content>
+                </Panel>
+ 
+                <Panel id="panelNordic" headerText="Nordic Components" class="demoSupplierCard">
+                    <content>
+                        <HBox id="hboxNordic" alignItems="Center" justifyContent="SpaceBetween">
+                            <Text id="metaNordic" class="demoSupplierMeta"
+                                text="Category: Electronics   •   Last Reviewed: 03 Jun 2026"/>
+                            <custom:RatingTrend id="nordicRating" value="3" maxValue="5" change="onRatingChange">
+                                <custom:trend>
+                                    <custom:TrendPoint id="nordicJan" period="Jan" score="3.9"/>
+                                    <custom:TrendPoint id="nordicFeb" period="Feb" score="3.6"/>
+                                    <custom:TrendPoint id="nordicMar" period="Mar" score="3.3"/>
+                                    <custom:TrendPoint id="nordicApr" period="Apr" score="3.1"/>
+                                    <custom:TrendPoint id="nordicMay" period="May" score="2.9"/>
+                                </custom:trend>
+                                <custom:customData>
+                                    <core:CustomData id="nordicCustomData" key="supplierName" value="Nordic Components"/>
+                                </custom:customData>
+                            </custom:RatingTrend>
+                        </HBox>
+                    </content>
+                </Panel>
+ 
+                <Panel id="panelMeridian" headerText="Meridian Parts Co." class="demoSupplierCard">
+                    <content>
+                        <HBox id="hboxMeridian" alignItems="Center" justifyContent="SpaceBetween">
+                            <Text id="metaMeridian" class="demoSupplierMeta"
+                                text="Category: Machined Parts   •   Last Reviewed: 22 Jun 2026"/>
+                            <custom:RatingTrend id="meridianRating" value="5" maxValue="5" change="onRatingChange">
+                                <custom:trend>
+                                    <custom:TrendPoint id="meridianJan" period="Jan" score="4.5"/>
+                                    <custom:TrendPoint id="meridianFeb" period="Feb" score="4.6"/>
+                                    <custom:TrendPoint id="meridianMar" period="Mar" score="4.7"/>
+                                    <custom:TrendPoint id="meridianApr" period="Apr" score="4.8"/>
+                                    <custom:TrendPoint id="meridianMay" period="May" score="4.9"/>
+                                </custom:trend>
+                                <custom:customData>
+                                    <core:CustomData id="meridianCustomData" key="supplierName" value="Meridian Parts Co."/>
+                                </custom:customData>
+                            </custom:RatingTrend>
+                        </HBox>
+                    </content>
+                </Panel>
+ 
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>
